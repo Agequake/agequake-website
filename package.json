@@ -1,0 +1,23 @@
+{
+  "name": "agequake-website",
+  "version": "1.0.0",
+  "description": "- **コーポレートトップ**: https://agequake.jp （index.html） - **施術院向けLP（Solution 01）**: https://agequake.jp/lp-shinkyu.html ※営業メールはこちらへ直接誘導",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Agequake/agequake-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Agequake/agequake-website/issues"
+  },
+  "homepage": "https://github.com/Agequake/agequake-website#readme",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

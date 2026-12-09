@@ -1,4 +1,4 @@
-const pptxgen = require("pptxgenjs");
+const pptxgen = require("/home/user/agequake-website/node_modules/pptxgenjs");
 const pres = new pptxgen();
 pres.defineLayout({ name: "A4P", width: 8.27, height: 11.69 });
 pres.layout = "A4P";
@@ -45,13 +45,19 @@ s.addText([
 
 s.addText("敬具", { ...body, x: L, y: 9.3, w: W, h: 0.3, align: "right", objectName: "keigu" });
 
-// 差出人
+// ロゴ（左下、差出人と並べる）
+s.addImage({
+  path: "/home/user/agequake-website/assets-design/agequakeロゴ④ゴールド.png",
+  x: 0.95, y: 9.55, w: 1.1, h: 1.1,
+  objectName: "logo",
+});
+
+// 差出人（ロゴの右に配置。"Agequake"テキストはロゴが代替するため省略）
 s.addText([
-  { text: "Agequake", options: { fontFace: "Cambria", fontSize: 18, bold: true, charSpacing: 2, breakLine: true } },
   { text: "米原　克則", options: { fontSize: 12, breakLine: true } },
   { text: "TEL　080-4027-7206", options: { fontSize: 10.5 } },
-], { ...body, x: 4.4, y: 9.72, w: 2.92, h: 0.95, align: "right", lineSpacingMultiple: 1.25, objectName: "sender" });
+], { ...body, x: 4.4, y: 9.75, w: 2.92, h: 0.75, align: "right", lineSpacingMultiple: 1.4, objectName: "sender" });
 
 s.addText("社会の変化を、地域の可能性に変える。", { ...body, x: L, y: 10.72, w: W, h: 0.28, align: "center", color: GOLD, fontSize: 9.5, charSpacing: 2, lineSpacingMultiple: 1.0, objectName: "philosophy" });
 
-pres.writeFile({ fileName: "/home/claude/letter/お知らせ_かえで整骨院.pptx" }).then(f => console.log("wrote", f));
+pres.writeFile({ fileName: "/home/user/agequake-website/letter/お知らせ_かえで整骨院.pptx" }).then(f => console.log("wrote", f));
