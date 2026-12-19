@@ -11,3 +11,42 @@
   # 直書きしている（Netlifyのビルド成果物には含まれない）。
   # Netlify環境変数 APPS_SCRIPT_SECRET と値が一致するため誤検知されるのを防ぐ。
   SECRETS_SCAN_OMIT_PATHS = "google-apps-script/**"
+
+# 旧ページ（施術院向けLP・湯治文化LP・サンプル申込フォーム）は公開サイトから外した。
+# 元のファイルはGitの履歴に残っている。戻すときはファイルを復元し、ここを消す。
+# あとで戻せるよう、ブラウザに長く記憶されない一時転送（302）にしている。
+[[redirects]]
+  from = "/lp-shinkyu.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/lp-shinkyu"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/lp-wa.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/lp-wa"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/form.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/form"
+  to = "/"
+  status = 302
+  force = true

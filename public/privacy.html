@@ -2,204 +2,110 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>プライバシーポリシー | Agequake</title>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NHNKTPSDZG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NHNKTPSDZG');
-</script>
-<meta name="description" content="Agequake社のプライバシーポリシーです。">
+<meta name="description" content="Agequakeのプライバシーポリシー。お預かりする個人情報の取り扱いについて定めています。">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
-  background: #faf8f3;
-  color: #1a1a2e;
-  font-size: 16px;
-  line-height: 1.8;
-}
-nav {
-  background: white; padding: 16px 48px; display: flex; justify-content: space-between;
-  align-items: center; box-shadow: 0 1px 8px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 200;
-}
-.nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.nav-logo-mark { height: 32px; width: auto; display: block; }
-.nav-logo { font-size: 20px; font-weight: 900; color: #1a1a2e; letter-spacing: 3px; }
-.nav-tagline { font-size: 10px; color: #aaa; letter-spacing: 2px; margin-top: 2px; }
-.nav-logo-text { height: 34px; width: auto; display: block; }
-.nav-cta {
-  background: #c9a84c; color: #1a1a2e; padding: 10px 22px; border-radius: 4px;
-  font-size: 13px; font-weight: bold; letter-spacing: 1px; cursor: pointer;
-  border: none; text-decoration: none; transition: opacity 0.2s;
-}
-.nav-cta:hover { opacity: 0.85; }
-.nav-links { display: flex; align-items: center; gap: 14px; }
-.nav-links a { color: rgba(26,26,46,0.45); text-decoration: none; font-size: 12px; transition: color 0.2s; }
-.nav-links a:hover { color: #c9a84c; }
-.nav-sep { color: rgba(26,26,46,0.15); font-size: 11px; }
-.page-hero {
-  background: linear-gradient(135deg, #0d1b2a 0%, #1a1a2e 45%, #0f3460 100%);
-  color: white; padding: 64px 80px; text-align: center;
-}
-.page-hero .sec-label {
-  font-size: 10px; letter-spacing: 4px; color: rgba(201,168,76,0.7);
-  text-transform: uppercase; display: block; margin-bottom: 16px;
-}
-.gold-divider { width: 48px; height: 2px; background: #c9a84c; margin: 0 auto 24px; }
-.page-hero h1 { font-size: 28px; font-weight: 900; }
-.doc-sec { padding: 64px 24px 96px; }
-.doc-wrap {
-  max-width: 720px; margin: 0 auto; background: white; border: 1px solid #e8e3d8;
-  border-radius: 8px; padding: 48px 40px; box-shadow: 0 4px 24px rgba(0,0,0,0.05);
-}
-.doc-wrap h2 { font-size: 17px; font-weight: bold; margin: 32px 0 12px; color: #1a1a2e; }
-.doc-wrap h2:first-child { margin-top: 0; }
-.doc-wrap p, .doc-wrap li { font-size: 14px; color: #555; line-height: 2; }
-.doc-wrap ul { margin-left: 20px; margin-bottom: 8px; }
-.doc-wrap .updated { font-size: 12px; color: #aaa; text-align: right; margin-top: 40px; }
-footer {
-  background: #0d1b2a; color: rgba(255,255,255,0.4); padding: 48px 80px; font-size: 12px; line-height: 2;
-}
-.footer-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-bottom: 6px; }
-.footer-logo-mark { height: 28px; width: auto; display: block; }
-.footer-logo { font-size: 18px; font-weight: 900; color: white; letter-spacing: 3px; }
-.footer-logo-text-wrap { background: #faf8f3; padding: 6px 14px; border-radius: 4px; display: inline-flex; align-items: center; }
-.footer-logo-text { height: 22px; width: auto; display: block; }
-.footer-tag { font-size: 10px; color: rgba(255,255,255,0.25); letter-spacing: 2px; margin-bottom: 24px; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px; margin-top: 16px; font-size: 11px; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
-.footer-links a { color: rgba(255,255,255,0.45); text-decoration: none; font-size: 12px; transition: color 0.2s; }
-.footer-links a:hover { color: #c9a84c; }
-.footer-sep { color: rgba(255,255,255,0.15); font-size: 11px; }
-@media (max-width: 768px) {
-  nav { padding: 14px 20px; }
-  .nav-logo-text { height: 26px; }
-  .nav-links { display: none; }
-  .nav-cta { padding: 8px 14px; font-size: 12px; letter-spacing: 0; }
-  .page-hero { padding: 48px 24px; }
-  .page-hero h1 { font-size: 22px; }
-  .doc-sec { padding: 40px 20px 64px; }
-  .doc-wrap { padding: 28px 20px; }
-  footer { padding: 40px 24px; }
-}
+:root{--navy:#0b1a33;--navy2:#0d1f3c;--gold:#c9a84c;--gold2:#e8d3a0;--ivory:#f3eee3;--muted:#93a1ba;--line:rgba(201,168,76,.22);
+--serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;
+--sans:"Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Noto Sans JP","Meiryo",sans-serif;
+--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--ivory);font-family:var(--sans);line-height:1.9;-webkit-font-smoothing:antialiased;word-break:auto-phrase}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,4vw,48px);background:rgba(11,26,51,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px}.logo img{display:block;width:auto}
+.logo .lm{height:36px}.logo .lw{height:30px}
+@media (max-width:640px){.logo .lm{height:28px}.logo .lw{height:22px}}
+.gnav{display:flex;align-items:center;gap:10px;font-size:13.5px;letter-spacing:.14em}
+.gnav a:not(.cta){position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:130px;height:38px;padding:0 24px;color:var(--ivory);isolation:isolate}
+.gnav a:not(.cta)::before{content:"";position:absolute;inset:0;z-index:-1;transform:skewX(-22deg);border:1px solid rgba(201,168,76,.85);background:linear-gradient(180deg,rgba(26,48,86,.78),rgba(11,26,51,.78));box-shadow:0 0 10px rgba(201,168,76,.28);transition:background .3s,box-shadow .3s}
+.gnav a:not(.cta):hover::before,.gnav a.on::before{background:linear-gradient(180deg,rgba(201,168,76,.28),rgba(11,26,51,.8));box-shadow:0 0 16px rgba(201,168,76,.5)}
+.gnav .cta{display:inline-flex;align-items:center;height:40px;margin-left:14px;padding:0 22px;color:var(--navy);background:var(--gold);border-radius:3px;font-size:14.5px}
+.gnav .cta:hover{background:var(--gold2)}
+@media (max-width:760px){.gnav a:not(.cta){display:none}}
+.hero{padding:clamp(70px,10vw,120px) clamp(20px,6vw,80px) clamp(40px,6vw,70px);max-width:1040px;margin:0 auto;
+  background:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(201,168,76,.08),transparent 70%)}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,44px);letter-spacing:.12em;margin-top:10px}
+main{max-width:1040px;margin:0 auto;padding:0 clamp(20px,6vw,80px) 110px}
+.block{padding:46px 0;border-top:1px solid var(--line)}
+.block h2{font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.6vw,28px);letter-spacing:.08em;line-height:1.6;margin:8px 0 18px}
+.block p{color:#cfd6e3;max-width:760px}
+.big{font-family:var(--serif);font-size:clamp(22px,3vw,32px);letter-spacing:.1em;line-height:1.6;color:#f4e7c3;margin:6px 0 20px}
+table.info{width:100%;border-collapse:collapse;margin-top:10px}
+table.info th,table.info td{text-align:left;vertical-align:top;padding:16px 10px;border-bottom:1px solid var(--line);font-size:14.5px}
+table.info th{width:28%;color:var(--gold2);font-weight:500;letter-spacing:.08em;white-space:nowrap}
+table.info td{color:#d6dce7}
+@media (max-width:640px){table.info th,table.info td{display:block;width:100%;padding:8px 2px}table.info th{padding-top:16px;border-bottom:none}}
+.sols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media (max-width:860px){.sols{grid-template-columns:1fr}}
+.sol{border:1px solid var(--line);padding:22px 20px;background:rgba(13,31,60,.55);display:block;transition:border-color .3s}
+.sol:hover{border-color:var(--gold)}
+.sol .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--gold)}
+.sol h3{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.06em;margin:6px 0 8px}
+.sol p{font-size:13.5px}
+.values{list-style:none;counter-reset:v;margin-top:10px}
+.values li{display:grid;grid-template-columns:56px 1fr;gap:6px 14px;padding:18px 0;border-bottom:1px dashed rgba(201,168,76,.18)}
+.values li::before{counter-increment:v;content:"0" counter(v);grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--gold);padding-top:3px}
+.values b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.06em;color:var(--ivory)}
+.values span{font-size:14px;color:#c5cddb}
+.policy h2{font-size:18px;margin-top:6px}
+.policy ul{margin:10px 0 0 1.4em;color:#cfd6e3}
+.policy li{padding:2px 0}
+.note{font-size:13px;color:var(--muted);margin-top:30px}
+.cta-box{margin-top:40px;text-align:center;padding:40px 20px;border:1px solid var(--line);background:rgba(13,31,60,.55)}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 38px;letter-spacing:.14em;font-size:14px;border-radius:2px;margin-top:14px}
+.btn:hover{background:var(--gold2)}
+footer{border-top:1px solid var(--line);padding:36px clamp(20px,6vw,80px);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;letter-spacing:.06em}
+footer .fl{display:flex;flex-direction:column}
+footer .fr{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.foot-logo{display:flex;align-items:center;gap:14px;margin-bottom:10px}.foot-logo .lm{height:44px}.foot-logo .lw{height:34px}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:12.5px}.flinks a:hover,.flinks a.on{color:var(--gold2)}
+@media (max-width:640px){footer .fr{align-items:flex-start}}
 </style>
 </head>
 <body>
-
-<nav>
-  <a href="index.html" class="nav-brand">
-    <img src="logo-mark.png" alt="Agequake" class="nav-logo-mark">
-    <img src="logo-text.png" alt="Agequake Management Consulting" class="nav-logo-text">
-  </a>
-  <div class="nav-links">
-    <a href="company.html">会社概要</a>
-    <span class="nav-sep">|</span>
-    <a href="legal.html">特定商取引法に基づく表記</a>
-    <span class="nav-sep">|</span>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <span class="nav-sep">|</span>
-    <a href="index.html#solutions">ソリューション</a>
-  </div>
-  <a href="index.html#contact" class="nav-cta">お問い合わせ</a>
-</nav>
-
-<section class="page-hero">
-  <span class="sec-label">Privacy Policy</span>
-  <div class="gold-divider"></div>
-  <h1>プライバシーポリシー</h1>
-</section>
-
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <p>
-      Agequake社（以下「当社」といいます）は、お客様からお預かりする個人情報を適切に取り扱うため、
-      以下のとおりプライバシーポリシーを定めます。
-    </p>
-
-    <h2>1. 取得する情報</h2>
-    <p>当社は、無料サンプルのお申し込みおよびお問い合わせの際、以下の情報を取得します。</p>
-    <ul>
-      <li>院名・ご担当者名</li>
-      <li>ご住所・郵便番号・電話番号</li>
-      <li>メールアドレス</li>
-      <li>その他お問い合わせ内容に含まれる情報</li>
-    </ul>
-
-    <h2>2. 利用目的</h2>
-    <p>取得した情報は、以下の目的の範囲内で利用します。</p>
-    <ul>
-      <li>無料サンプルの発送・お届け状況のご連絡</li>
-      <li>お問い合わせ・ご相談への対応</li>
-      <li>サービスに関するご案内（ご希望される場合のみ）</li>
-    </ul>
-
-    <h2>3. 第三者提供</h2>
-    <p>
-      当社は、法令に基づく場合を除き、お客様の同意なく取得した個人情報を第三者に提供することはありません。
-    </p>
-
-    <h2>4. 業務委託先への提供</h2>
-    <p>
-      サンプル発送業務等を委託する場合、業務に必要な範囲で個人情報を委託先に取り扱わせることがあります。
-      この場合、委託先に対して適切な監督を行います。
-    </p>
-
-    <h2>5. 個人情報の管理</h2>
-    <p>
-      当社は、お預かりした個人情報の漏えい・滅失・改ざんを防止するため、適切な安全管理措置を講じます。
-    </p>
-
-    <h2>6. 開示・訂正・削除等のご請求</h2>
-    <p>
-      お客様ご本人からの個人情報の開示・訂正・利用停止・削除等のご請求については、
-      本人確認のうえ、合理的な範囲で対応いたします。下記のお問い合わせ先までご連絡ください。
-    </p>
-
-    <h2>7. お問い合わせ先</h2>
-    <p>
-      Agequake社<br>
-      メール: <a href="mailto:agequake@outlook.com" style="color:#a8893c;">agequake@outlook.com</a>
-    </p>
-
-    <h2>8. 改定について</h2>
-    <p>
-      本ポリシーの内容は、法令の変更その他の必要に応じて、予告なく変更することがあります。
-      変更後のプライバシーポリシーは、本ページに掲載した時点から効力を生じるものとします。
-    </p>
-
-    <div class="updated">最終更新日：2026年6月14日</div>
-  </div>
-</section>
-
-<footer>
-  <a href="index.html" class="footer-brand">
-    <img src="logo-mark.png" alt="Agequake" class="footer-logo-mark">
-    <div class="footer-logo-text-wrap">
-      <img src="logo-text.png" alt="Agequake Management Consulting" class="footer-logo-text">
-    </div>
-  </a>
-  <div class="footer-tag">社会の変化を、地域の可能性に変える。</div>
-  <div style="margin-bottom:28px;">
-    社会の変化から生まれる課題を発見し、<br>
-    持続可能な仕組みに変えるコンサルティングカンパニーです。
-  </div>
-  <div class="footer-links">
+<header class="site-header">
+  <a href="index.html" class="logo" aria-label="Agequake トップへ"><img class="lm" src="logo-mark.png" alt=""><img class="lw" src="logo-word-light.png" alt="Agequake"></a>
+  <nav class="gnav">
     <a href="index.html">トップ</a>
-    <span class="footer-sep">|</span>
     <a href="company.html">会社概要</a>
-    <span class="footer-sep">|</span>
-    <a href="legal.html">特定商取引法に基づく表記</a>
-    <span class="footer-sep">|</span>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <span class="footer-sep">|</span>
-    <a href="lp-shinkyu.html">施術院経営支援</a>
-  </div>
-  <div class="footer-bottom">© 2022-2026 Agequake All Rights Reserved.</div>
+    <a href="mailto:agequake@outlook.com?subject=%E3%81%94%E7%9B%B8%E8%AB%87" class="cta">ご相談</a>
+  </nav>
+</header>
+<section class="hero"><div class="eyebrow">PRIVACY POLICY</div><h1>プライバシーポリシー</h1></section>
+<main>
+
+<div class="policy">
+<section class="block" style="border-top:none;padding-top:0">
+  <p>Agequake（以下「当社」といいます）は、お客様からお預かりする個人情報を適切に取り扱うため、以下のとおりプライバシーポリシーを定めます。</p>
+</section>
+<section class="block"><h2>1. 取得する情報</h2>
+  <p>当社は、ご相談・お問い合わせ、およびご契約に際して、以下の情報を取得することがあります。</p>
+  <ul><li>会社名・団体名、お名前</li><li>ご住所・電話番号・メールアドレス</li><li>ご相談内容に含まれる情報（事業や資産、ご家族の状況など）</li></ul></section>
+<section class="block"><h2>2. 利用目的</h2>
+  <p>取得した情報は、以下の目的の範囲内で利用します。</p>
+  <ul><li>ご相談・お問い合わせへの対応</li><li>コンサルティングサービスのご提案・ご提供</li><li>サービスに関するご案内（ご希望される場合のみ）</li></ul></section>
+<section class="block"><h2>3. 第三者提供</h2>
+  <p>当社は、法令に基づく場合を除き、お客様の同意なく個人情報を第三者に提供することはありません。税理士・司法書士などの提携専門家をご紹介する場合も、事前にお客様の同意をいただいたうえで、必要な範囲に限って情報をお伝えします。</p></section>
+<section class="block"><h2>4. 業務委託先への提供</h2>
+  <p>業務の一部を外部に委託する場合、業務に必要な範囲で個人情報を委託先に取り扱わせることがあります。この場合、委託先に対して適切な監督を行います。</p></section>
+<section class="block"><h2>5. 個人情報の管理</h2>
+  <p>当社は、お預かりした個人情報の漏えい・滅失・改ざんを防止するため、適切な安全管理措置を講じます。AIを用いた分析を行う場合も、個人を特定できる情報の取り扱いには十分に注意します。</p></section>
+<section class="block"><h2>6. 開示・訂正・削除等のご請求</h2>
+  <p>お客様ご本人からの個人情報の開示・訂正・利用停止・削除等のご請求については、本人確認のうえ、合理的な範囲で対応いたします。下記のお問い合わせ先までご連絡ください。</p></section>
+<section class="block"><h2>7. お問い合わせ先</h2>
+  <p>Agequake<br>メール：agequake@outlook.com</p></section>
+<section class="block"><h2>8. 改定について</h2>
+  <p>本ポリシーの内容は、法令の変更その他の必要に応じて、予告なく変更することがあります。変更後のプライバシーポリシーは、本ページに掲載した時点から効力を生じるものとします。</p>
+  <p class="note">最終更新日：2026年12月19日</p></section>
+</div>
+
+</main>
+<footer>
+  <div class="fl"><div class="foot-logo"><img class="lm" src="logo-mark.png" alt=""><img class="lw" src="logo-word-light.png" alt="Agequake"></div>〒567-0802 大阪府茨木市総持寺駅前町10-25 2F</div>
+  <div class="fr"><nav class="flinks"><a href="index.html">トップ</a><a href="company.html">会社概要</a><a href="legal.html">特定商取引法に基づく表記</a><a href="privacy.html" class="on">プライバシーポリシー</a></nav><div>© 2022 Agequake All Rights Reserved.</div></div>
 </footer>
 </body>
 </html>
