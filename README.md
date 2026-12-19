@@ -53,7 +53,7 @@
 ## 外部連携
 
 - `netlify/functions/` と `google-apps-script/` は旧サンプル申込フォーム（form.html）用。フォームは公開から外したが、コードは残している
-- Google Analytics 4（測定ID `G-NHNKTPSDZG`）は旧ページに設置していた。新しい4ページには現在入っていない
+- Google Analytics 4（測定ID `G-NHNKTPSDZG`）を全4ページの `<head>` に設置。プライバシーポリシー「6. アクセス解析ツールについて」で告知
 
 ---
 
