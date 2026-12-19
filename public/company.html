@@ -2,518 +2,147 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>会社概要 | Agequake</title>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NHNKTPSDZG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NHNKTPSDZG');
-</script>
-<meta name="description" content="Agequake社の経営理念（Philosophy）・Mission・Vision・Valueをご紹介します。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<meta name="description" content="Agequakeの会社概要。理念、基本情報、事業内容、ミッション・ビジョン・行動指針をご紹介します。">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
-  background: #faf8f3;
-  color: #1a1a2e;
-  font-size: 16px;
-  line-height: 1.8;
-  word-break: auto-phrase;
-}
-nav {
-  background: white; padding: 16px 48px; display: flex; justify-content: space-between;
-  align-items: center; box-shadow: 0 1px 8px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 200;
-}
-.nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.nav-logo-mark { height: 32px; width: auto; display: block; }
-.nav-logo { font-size: 20px; font-weight: 900; color: #1a1a2e; letter-spacing: 3px; }
-.nav-tagline { font-size: 10px; color: #aaa; letter-spacing: 2px; margin-top: 2px; }
-.nav-logo-text { height: 34px; width: auto; display: block; }
-.nav-cta {
-  background: #c9a84c; color: #1a1a2e; padding: 10px 22px; border-radius: 4px;
-  font-size: 13px; font-weight: bold; letter-spacing: 1px; cursor: pointer;
-  border: none; text-decoration: none; transition: opacity 0.2s;
-}
-.nav-cta:hover { opacity: 0.85; }
-.nav-links { display: flex; align-items: center; gap: 14px; }
-.nav-links a { color: rgba(26,26,46,0.45); text-decoration: none; font-size: 12px; transition: color 0.2s; }
-.nav-links a:hover { color: #c9a84c; }
-.nav-sep { color: rgba(26,26,46,0.15); font-size: 11px; }
-
-.page-hero {
-  background: linear-gradient(135deg, #0d1b2a 0%, #1a1a2e 45%, #0f3460 100%);
-  color: white; padding: 64px 80px; text-align: center;
-}
-.page-hero .sec-label {
-  font-size: 10px; letter-spacing: 4px; color: rgba(201,168,76,0.7);
-  text-transform: uppercase; display: block; margin-bottom: 16px;
-}
-.gold-divider { width: 48px; height: 2px; background: #c9a84c; margin: 0 auto 24px; }
-.page-hero h1 { font-size: 28px; font-weight: 900; }
-
-/* ===== Philosophy（経営理念）: 最上段の特別ブロック ===== */
-.philosophy-block {
-  background: linear-gradient(135deg, #0d1b2a 0%, #1a1a2e 45%, #0f3460 100%);
-  color: white; padding: 80px 24px 96px; text-align: center;
-}
-.ph-eyebrow {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 14px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: #c9a84c;
-  margin-bottom: 18px;
-}
-.ph-headline {
-  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  font-size: 30px;
-  font-weight: 600;
-  line-height: 1.7;
-  max-width: 620px;
-  margin: 0 auto 28px;
-}
-.ph-body {
-  max-width: 520px;
-  margin: 0 auto;
-  font-size: 14px;
-  color: rgba(255,255,255,0.7);
-  line-height: 2.1;
-}
-.ph-body .accent { color: #c9a84c; }
-
-/* ===== Mission / Vision ===== */
-.doc-sec { padding: 64px 24px 0; }
-.doc-sec:last-of-type { padding-bottom: 96px; }
-.doc-wrap {
-  max-width: 720px; margin: 0 auto 32px; background: white; border: 1px solid #e8e3d8;
-  border-radius: 8px; padding: 48px 40px; box-shadow: 0 4px 24px rgba(0,0,0,0.05);
-}
-.doc-eyebrow {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 13px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: #a8893c;
-  display: block;
-  margin-bottom: 12px;
-}
-.doc-catch {
-  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  font-size: 21px;
-  font-weight: 600;
-  color: #1a1a2e;
-  line-height: 1.6;
-  margin-bottom: 20px;
-}
-.doc-wrap p { font-size: 14px; color: #555; line-height: 2; }
-.doc-wrap p + p { margin-top: 4px; }
-
-/* ===== Value（行動指針） ===== */
-.value-list {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-}
-.value-item { display: flex; gap: 20px; align-items: flex-start; }
-.value-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 28px;
-  font-style: italic;
-  color: #c9a84c;
-  line-height: 1.4;
-  flex-shrink: 0;
-  min-width: 36px;
-}
-.value-title {
-  font-size: 15px;
-  font-weight: bold;
-  color: #1a1a2e;
-  margin-bottom: 6px;
-}
-.value-body { font-size: 14px; color: #555; line-height: 2; }
-
-/* ===== 基本情報（Company Profile） ===== */
-.info-table { width: 100%; border-collapse: collapse; }
-.info-table tr { border-bottom: 1px solid #f0ece1; }
-.info-table tr:last-child { border-bottom: none; }
-.info-table th {
-  text-align: left;
-  font-size: 13px;
-  font-weight: bold;
-  color: #a8893c;
-  letter-spacing: 1px;
-  padding: 16px 24px 16px 0;
-  width: 160px;
-  vertical-align: top;
-  white-space: nowrap;
-}
-.info-table td { font-size: 14px; color: #333; padding: 16px 0; line-height: 1.9; }
-
-/* ===== 温泉研究所セクション ===== */
-.onsenlab-sec {
-  padding: 96px 24px;
-  background: #faf8f3;
-}
-.onsenlab-inner {
-  max-width: 720px;
-  margin: 0 auto;
-  text-align: center;
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.9s ease, transform 0.9s ease;
-}
-.onsenlab-inner.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.onsenlab-eyebrow {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 13px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: #a8893c;
-  display: block;
-  margin-bottom: 12px;
-}
-.onsenlab-rule {
-  width: 48px;
-  height: 1px;
-  background: #c9a84c;
-  margin: 0 auto 28px;
-  opacity: 0.5;
-}
-.onsenlab-headline {
-  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  font-size: clamp(22px, 4vw, 30px);
-  font-weight: 600;
-  color: #1a1a2e;
-  line-height: 1.6;
-  letter-spacing: 0.08em;
-  margin-bottom: 28px;
-}
-.onsenlab-body {
-  font-size: 14px;
-  color: #555;
-  line-height: 2.2;
-  margin-bottom: 40px;
-}
-.onsenlab-btn {
-  display: inline-block;
-  padding: 14px 40px;
-  border: 1px solid #1a1a2e;
-  color: #1a1a2e;
-  text-decoration: none;
-  font-size: 13px;
-  letter-spacing: 2px;
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
-}
-.onsenlab-btn:hover {
-  background: #1a1a2e;
-  color: #f5efe4;
-  border-color: #1a1a2e;
-}
-
-/* ===== 事業内容（Business） ===== */
-.business-list {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-}
-.business-item { display: flex; gap: 20px; align-items: flex-start; }
-.business-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 26px;
-  color: #c9a84c;
-  line-height: 1.5;
-  flex-shrink: 0;
-  min-width: 32px;
-}
-.business-title {
-  font-size: 15px;
-  font-weight: bold;
-  color: #1a1a2e;
-  margin-bottom: 6px;
-}
-.business-body { font-size: 14px; color: #555; line-height: 2; }
-
-footer {
-  background: #0d1b2a; color: rgba(255,255,255,0.4); padding: 48px 80px; font-size: 12px; line-height: 2;
-}
-.footer-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-bottom: 6px; }
-.footer-logo-mark { height: 28px; width: auto; display: block; }
-.footer-logo { font-size: 18px; font-weight: 900; color: white; letter-spacing: 3px; }
-.footer-logo-text-wrap { background: #faf8f3; padding: 6px 14px; border-radius: 4px; display: inline-flex; align-items: center; }
-.footer-logo-text { height: 22px; width: auto; display: block; }
-.footer-tag { font-size: 10px; color: rgba(255,255,255,0.25); letter-spacing: 2px; margin-bottom: 24px; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px; margin-top: 16px; font-size: 11px; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
-.footer-links a { color: rgba(255,255,255,0.45); text-decoration: none; font-size: 12px; transition: color 0.2s; }
-.footer-links a:hover { color: #c9a84c; }
-.footer-sep { color: rgba(255,255,255,0.15); font-size: 11px; }
-
-@media (max-width: 768px) {
-  nav { padding: 14px 20px; }
-  .nav-logo-text { height: 26px; }
-  .nav-links { display: none; }
-  .nav-cta { padding: 8px 14px; font-size: 12px; letter-spacing: 0; }
-  .page-hero { padding: 48px 24px; }
-  .page-hero h1 { font-size: 22px; }
-  .philosophy-block { padding: 56px 20px 64px; }
-  .ph-headline { font-size: 22px; }
-  .ph-body br { display: none; }
-  .doc-sec { padding: 40px 20px 0; }
-  .doc-sec:last-of-type { padding-bottom: 64px; }
-  .doc-wrap { padding: 28px 20px; }
-  .doc-catch { font-size: 18px; }
-  .value-item { gap: 14px; }
-  .value-num { font-size: 22px; min-width: 28px; }
-  .info-table th, .info-table td { display: block; width: 100%; padding: 0; white-space: normal; }
-  .info-table th { padding-top: 16px; padding-bottom: 4px; }
-  .info-table td { padding-bottom: 16px; }
-  .business-item { gap: 14px; }
-  .business-num { font-size: 20px; min-width: 26px; }
-  footer { padding: 40px 24px; }
-}
+:root{--navy:#0b1a33;--navy2:#0d1f3c;--gold:#c9a84c;--gold2:#e8d3a0;--ivory:#f3eee3;--muted:#93a1ba;--line:rgba(201,168,76,.22);
+--serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;
+--sans:"Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Noto Sans JP","Meiryo",sans-serif;
+--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--ivory);font-family:var(--sans);line-height:1.9;-webkit-font-smoothing:antialiased;word-break:auto-phrase}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,4vw,48px);background:rgba(11,26,51,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px}.logo img{display:block;width:auto}
+.logo .lm{height:36px}.logo .lw{height:30px}
+@media (max-width:640px){.logo .lm{height:28px}.logo .lw{height:22px}}
+.gnav{display:flex;align-items:center;gap:10px;font-size:13.5px;letter-spacing:.14em}
+.gnav a:not(.cta){position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:130px;height:38px;padding:0 24px;color:var(--ivory);isolation:isolate}
+.gnav a:not(.cta)::before{content:"";position:absolute;inset:0;z-index:-1;transform:skewX(-22deg);border:1px solid rgba(201,168,76,.85);background:linear-gradient(180deg,rgba(26,48,86,.78),rgba(11,26,51,.78));box-shadow:0 0 10px rgba(201,168,76,.28);transition:background .3s,box-shadow .3s}
+.gnav a:not(.cta):hover::before,.gnav a.on::before{background:linear-gradient(180deg,rgba(201,168,76,.28),rgba(11,26,51,.8));box-shadow:0 0 16px rgba(201,168,76,.5)}
+.gnav .cta{display:inline-flex;align-items:center;height:40px;margin-left:14px;padding:0 22px;color:var(--navy);background:var(--gold);border-radius:3px;font-size:14.5px}
+.gnav .cta:hover{background:var(--gold2)}
+@media (max-width:760px){.gnav a:not(.cta){display:none}}
+.hero{padding:clamp(70px,10vw,120px) clamp(20px,6vw,80px) clamp(40px,6vw,70px);max-width:1040px;margin:0 auto;
+  background:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(201,168,76,.08),transparent 70%)}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,44px);letter-spacing:.12em;margin-top:10px}
+main{max-width:1040px;margin:0 auto;padding:0 clamp(20px,6vw,80px) 110px}
+.block{padding:46px 0;border-top:1px solid var(--line)}
+.block h2{font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.6vw,28px);letter-spacing:.08em;line-height:1.6;margin:8px 0 18px}
+.block p{color:#cfd6e3;max-width:760px}
+.big{font-family:var(--serif);font-size:clamp(22px,3vw,32px);letter-spacing:.1em;line-height:1.6;color:#f4e7c3;margin:6px 0 20px}
+table.info{width:100%;border-collapse:collapse;margin-top:10px}
+table.info th,table.info td{text-align:left;vertical-align:top;padding:16px 10px;border-bottom:1px solid var(--line);font-size:14.5px}
+table.info th{width:28%;color:var(--gold2);font-weight:500;letter-spacing:.08em;white-space:nowrap}
+table.info td{color:#d6dce7}
+@media (max-width:640px){table.info th,table.info td{display:block;width:100%;padding:8px 2px}table.info th{padding-top:16px;border-bottom:none}}
+.sols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media (max-width:860px){.sols{grid-template-columns:1fr}}
+.sol{border:1px solid var(--line);padding:22px 20px;background:rgba(13,31,60,.55);display:block;transition:border-color .3s}
+.sol:hover{border-color:var(--gold)}
+.sol .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--gold)}
+.sol h3{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.06em;margin:6px 0 8px}
+.sol p{font-size:13.5px}
+.values{list-style:none;counter-reset:v;margin-top:10px}
+.values li{display:grid;grid-template-columns:56px 1fr;gap:6px 14px;padding:18px 0;border-bottom:1px dashed rgba(201,168,76,.18)}
+.values li::before{counter-increment:v;content:"0" counter(v);grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--gold);padding-top:3px}
+.values b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.06em;color:var(--ivory)}
+.values span{font-size:14px;color:#c5cddb}
+.policy h2{font-size:18px;margin-top:6px}
+.policy ul{margin:10px 0 0 1.4em;color:#cfd6e3}
+.policy li{padding:2px 0}
+.note{font-size:13px;color:var(--muted);margin-top:30px}
+.cta-box{margin-top:40px;text-align:center;padding:40px 20px;border:1px solid var(--line);background:rgba(13,31,60,.55)}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 38px;letter-spacing:.14em;font-size:14px;border-radius:2px;margin-top:14px}
+.btn:hover{background:var(--gold2)}
+footer{border-top:1px solid var(--line);padding:36px clamp(20px,6vw,80px);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;letter-spacing:.06em}
+footer .fl{display:flex;flex-direction:column}
+footer .fr{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.foot-logo{display:flex;align-items:center;gap:14px;margin-bottom:10px}.foot-logo .lm{height:44px}.foot-logo .lw{height:34px}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:12.5px}.flinks a:hover,.flinks a.on{color:var(--gold2)}
+@media (max-width:640px){footer .fr{align-items:flex-start}}
 </style>
 </head>
 <body>
-
-<nav>
-  <a href="index.html" class="nav-brand">
-    <img src="logo-mark.png" alt="Agequake" class="nav-logo-mark">
-    <img src="logo-text.png" alt="Agequake Management Consulting" class="nav-logo-text">
-  </a>
-  <div class="nav-links">
-    <a href="company.html">会社概要</a>
-    <span class="nav-sep">|</span>
-    <a href="legal.html">特定商取引法に基づく表記</a>
-    <span class="nav-sep">|</span>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <span class="nav-sep">|</span>
-    <a href="index.html#solutions">ソリューション</a>
-  </div>
-  <a href="index.html#contact" class="nav-cta">お問い合わせ</a>
-</nav>
-
-<section class="page-hero">
-  <span class="sec-label">Company</span>
-  <div class="gold-divider"></div>
-  <h1>会社概要</h1>
-</section>
-
-<!-- Philosophy（経営理念） -->
-<section class="philosophy-block">
-  <span class="ph-eyebrow">Philosophy</span>
-  <h2 class="ph-headline">社会の変化を、<br>地域の可能性に変える。</h2>
-  <p class="ph-body">
-    高齢化、人口減少、価値観の多様化。<br>
-    社会の変化は、ときに課題として地域に現れます。<br>
-    けれどその中には、まだ誰も手をつけていない<span class="accent">可能性</span>が眠っています。<br>
-    私たちは、地域に根ざした文化や資源、人の力を活かし、<br>
-    変化を地域の新しい価値へと変えていきます。
-  </p>
-</section>
-
-<!-- 基本情報（Company Profile） -->
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <span class="doc-eyebrow">Company Profile（基本情報）</span>
-    <table class="info-table">
-      <tr>
-        <th>会社名</th>
-        <td>Agequake（エイジクエイク）</td>
-      </tr>
-      <tr>
-        <th>代表者</th>
-        <td>新堀 博</td>
-      </tr>
-      <tr>
-        <th>所在地</th>
-        <td>大阪府茨木市総持寺10</td>
-      </tr>
-      <tr>
-        <th>設立年月</th>
-        <td>2022年9月</td>
-      </tr>
-      <tr>
-        <th>お問い合わせ先</th>
-        <td>080-4027-7206</td>
-      </tr>
-    </table>
-  </div>
-</section>
-
-<!-- 事業内容（Business） -->
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <span class="doc-eyebrow">Business（事業内容）</span>
-    <h2 class="doc-catch">経営コンサルティング事業</h2>
-    <p style="margin-bottom:16px;">社会の変化から生まれる課題を発見し、業界ごとに最適な仕組みを設計・実装します。地方創生・観光支援をはじめ、観光や湯治のような「体験」の分野、施術のような「人の手」の分野など、AIでは代わりのきかない領域を軸にコンサルティングを行っています。</p>
-    <p style="margin-bottom:32px;">現在、以下のソリューションを展開しています。</p>
-    <div class="business-list">
-      <div class="business-item">
-        <div class="business-num">①</div>
-        <div>
-          <div class="business-title">施術院経営支援</div>
-          <div class="business-body">鍼灸・整体・マッサージ院向けに、客単価改善・ホームケア導線・メニュー設計を一気通貫で支援。<a href="lp-shinkyu.html" style="color:#a8893c;">詳しく見る →</a></div>
-        </div>
-      </div>
-      <div class="business-item">
-        <div class="business-num">②</div>
-        <div>
-          <div class="business-title">未病ソリューション</div>
-          <div class="business-body">病気になる前の段階に着目し、温浴・食・運動の分野で予防的ライフスタイルを提案する商品・サービスを開発。</div>
-        </div>
-      </div>
-      <div class="business-item">
-        <div class="business-num">③</div>
-        <div>
-          <div class="business-title">エイジングデザイン</div>
-          <div class="business-body">"老い"を課題ではなく豊かさとして再定義し、地域コミュニティ・学習・生きがいづくりの場を設計。</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Mission -->
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <span class="doc-eyebrow">Mission（使命）</span>
-    <h2 class="doc-catch">未病と地域課題を、仕組みで解決する。</h2>
-    <p>
-      病気になる前。<br>
-      介護が必要になる前。<br>
-      地域の活力が失われる前。
-    </p>
-    <p>
-      私たちは制度の対象になる前の課題に着目し、<br>
-      持続可能な仕組みとして社会に実装します。
-    </p>
-  </div>
-</section>
-
-<!-- Vision -->
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <span class="doc-eyebrow">Vision（目指す未来）</span>
-    <h2 class="doc-catch">人生100年時代の可能性を広げるプラットフォームになる。</h2>
-    <p>
-      健康。学び。交流。地域文化。
-    </p>
-    <p>
-      私たちは、日本の養生文化と地域資源を活かし、<br>
-      人生後半戦をもっと楽しめる社会を実現します。
-    </p>
-  </div>
-</section>
-
-<!-- Value -->
-<section class="doc-sec">
-  <div class="doc-wrap">
-    <span class="doc-eyebrow">Value（行動指針）</span>
-    <div class="value-list">
-      <div class="value-item">
-        <div class="value-num">01</div>
-        <div>
-          <div class="value-title">変化を可能性として捉える</div>
-          <div class="value-body">社会課題を悲観しない。変化の中に新しい価値を見出す。</div>
-        </div>
-      </div>
-      <div class="value-item">
-        <div class="value-num">02</div>
-        <div>
-          <div class="value-title">課題の一歩手前を見る</div>
-          <div class="value-body">制度が動く前に。問題が深刻化する前に。未病の段階から向き合う。</div>
-        </div>
-      </div>
-      <div class="value-item">
-        <div class="value-num">03</div>
-        <div>
-          <div class="value-title">仕組みで解決する</div>
-          <div class="value-body">一時的な対症療法ではなく、継続可能な仕組みを創る。</div>
-        </div>
-      </div>
-      <div class="value-item">
-        <div class="value-num">04</div>
-        <div>
-          <div class="value-title">地域に根ざす</div>
-          <div class="value-body">地域に眠る文化や資源を活かし、地域の未来に貢献する。</div>
-        </div>
-      </div>
-      <div class="value-item">
-        <div class="value-num">05</div>
-        <div>
-          <div class="value-title">人生を豊かにする</div>
-          <div class="value-body">健康は目的ではなく手段。人が学び、出会い、挑戦し続けられる社会を目指す。</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 温泉研究所 -->
-<section class="onsenlab-sec">
-  <div class="onsenlab-inner" id="onsenlab-block">
-    <span class="onsenlab-eyebrow">研究・文化・湯治</span>
-    <div class="onsenlab-rule"></div>
-    <h2 class="onsenlab-headline">温泉を、もっと深く知る。</h2>
-    <p class="onsenlab-body">
-      温泉研究所は、日本に古くから根づく湯治文化や養生の知恵を見つめ直し、<br>
-      現代に活かすための非営利研究活動です。<br>
-      温泉の歴史、文化、療養、地域性など、多角的な視点から情報を発信しています。
-    </p>
-    <a
-      href="https://onsen-lab.jp"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="onsenlab-btn"
-      aria-label="温泉研究所のウェブサイトを別タブで開く"
-    >温泉研究所を見る</a>
-  </div>
-</section>
-
-<footer>
-  <a href="index.html" class="footer-brand">
-    <img src="logo-mark.png" alt="Agequake" class="footer-logo-mark">
-    <div class="footer-logo-text-wrap">
-      <img src="logo-text.png" alt="Agequake Management Consulting" class="footer-logo-text">
-    </div>
-  </a>
-  <div class="footer-tag">社会の変化を、地域の可能性に変える。</div>
-  <div style="margin-bottom:28px;">
-    社会の変化から生まれる課題を発見し、<br>
-    持続可能な仕組みに変えるコンサルティングカンパニーです。
-  </div>
-  <div class="footer-links">
+<header class="site-header">
+  <a href="index.html" class="logo" aria-label="Agequake トップへ"><img class="lm" src="logo-mark.png" alt=""><img class="lw" src="logo-word-light.png" alt="Agequake"></a>
+  <nav class="gnav">
     <a href="index.html">トップ</a>
-    <span class="footer-sep">|</span>
-    <a href="company.html">会社概要</a>
-    <span class="footer-sep">|</span>
-    <a href="legal.html">特定商取引法に基づく表記</a>
-    <span class="footer-sep">|</span>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <span class="footer-sep">|</span>
-    <a href="lp-shinkyu.html">施術院経営支援</a>
+    <a href="company.html" class="on">会社概要</a>
+    <a href="mailto:agequake@outlook.com?subject=%E3%81%94%E7%9B%B8%E8%AB%87" class="cta">ご相談</a>
+  </nav>
+</header>
+<section class="hero"><div class="eyebrow">COMPANY</div><h1>会社概要</h1></section>
+<main>
+
+<section class="block">
+  <div class="eyebrow">PHILOSOPHY</div>
+  <p class="big">社会の変化を、<br>地域の可能性に変える。</p>
+  <p>高齢化、人口減少、価値観の多様化。社会の変化は、ときに課題として私たちの暮らしや事業、地域に現れます。けれどその中には、まだ誰も手をつけていない可能性が眠っています。</p>
+  <p style="margin-top:12px">私たちは、金融の知見とAIによるデータ分析、そして顔を合わせた対話を組み合わせ、変化を一人ひとりの安心と、地域の新しい価値へと変えていきます。</p>
+</section>
+
+<section class="block">
+  <div class="eyebrow">COMPANY PROFILE</div>
+  <h2>基本情報</h2>
+  <table class="info">
+    <tr><th>会社名</th><td>Agequake（エイジクエイク）</td></tr>
+    <tr><th>代表者</th><td>新堀 博</td></tr>
+    <tr><th>所在地</th><td>〒567-0802 大阪府茨木市総持寺駅前町10-25 2F</td></tr>
+    <tr><th>設立年月</th><td>2022年9月</td></tr>
+    <tr><th>事業内容</th><td>経営コンサルティング事業</td></tr>
+    <tr><th>お問い合わせ</th><td>TEL 080-4027-7206<br>agequake@outlook.com</td></tr>
+  </table>
+</section>
+
+<section class="block">
+  <div class="eyebrow">BUSINESS</div>
+  <h2>事業内容</h2>
+  <p><b style="color:var(--gold2);font-weight:500">経営コンサルティング事業</b></p>
+  <p style="margin-top:8px">金融の知見をベースに、AIによるデータ分析と、対面での丁寧なご説明を組み合わせた経営支援を行っています。税理士・司法書士などの提携専門家とも連携し、必要な支援をワンストップでおつなぎします。</p>
+  <div class="sols">
+    <a class="sol" href="index.html#solutions"><div class="k">SOLUTION 01 ／ 個人・家族</div><h3>経営者のお金を守る</h3><p>ライフプランの整理、事業承継・相続対策の検討を、ご家族も交えて支援します。</p></a>
+    <a class="sol" href="index.html#solutions"><div class="k">SOLUTION 02 ／ 事業</div><h3>収益力を高める仕組みをつくる</h3><p>財務の見える化と市場の分析をもとに、価格・メニュー・時間の使い方を見直します。</p></a>
+    <a class="sol" href="index.html#solutions"><div class="k">SOLUTION 03 ／ 地域</div><h3>地域の可能性を広げる</h3><p>統計データの見える化と対話の場づくりで、地域経済の戦略づくりを支援します。</p></a>
   </div>
-  <div class="footer-bottom">© 2022-2026 Agequake All Rights Reserved.</div>
+</section>
+
+<section class="block">
+  <div class="eyebrow">MISSION</div>
+  <p class="big">社会課題を、<br>持続可能な仕組みに変える。</p>
+  <p>その場かぎりの助言で終わらせず、現場で回り続け、成果が積み上がっていく仕組みとして実装します。</p>
+</section>
+
+<section class="block">
+  <div class="eyebrow">VISION</div>
+  <p class="big">地域から、<br>未来のモデルを創る。</p>
+  <p>地域で生まれた一つひとつの解決策を、同じ課題を抱える別の地域や事業へと広げていきます。</p>
+</section>
+
+<section class="block">
+  <div class="eyebrow">VALUE</div>
+  <h2>行動指針</h2>
+  <ul class="values">
+    <li><b>変化を可能性として捉える</b><span>社会の変化を悲観しない。変化の中に新しい価値を見出す。</span></li>
+    <li><b>数字で向き合う</b><span>思い込みではなく、データで現状を捉え、根拠のある打ち手を選ぶ。</span></li>
+    <li><b>顔を合わせて決める</b><span>大切な決断ほど、対面で納得いくまでご説明する。</span></li>
+    <li><b>仕組みで解決する</b><span>一時的な対症療法ではなく、続けられる仕組みをつくる。</span></li>
+    <li><b>地域に根ざす</b><span>地域に眠る資源と人の力を活かし、地域の未来に貢献する。</span></li>
+  </ul>
+</section>
+
+<div class="cta-box">
+  <p>事業やお金のお悩みについて、お気軽にご相談ください。ご相談は無料です。</p>
+  <a class="btn" href="mailto:agequake@outlook.com?subject=%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する</a>
+  <p class="note" style="margin-top:16px">TEL 080-4027-7206 ／ 営業電話は一切いたしません。</p>
+</div>
+
+</main>
+<footer>
+  <div class="fl"><div class="foot-logo"><img class="lm" src="logo-mark.png" alt=""><img class="lw" src="logo-word-light.png" alt="Agequake"></div>〒567-0802 大阪府茨木市総持寺駅前町10-25 2F</div>
+  <div class="fr"><nav class="flinks"><a href="index.html">トップ</a><a href="company.html" class="on">会社概要</a><a href="legal.html">特定商取引法に基づく表記</a><a href="privacy.html">プライバシーポリシー</a></nav><div>© 2022 Agequake All Rights Reserved.</div></div>
 </footer>
-<script>
-  const el = document.getElementById('onsenlab-block');
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
-  }, { threshold: 0.15 });
-  obs.observe(el);
-</script>
 </body>
 </html>
